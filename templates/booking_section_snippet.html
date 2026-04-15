@@ -1,0 +1,100 @@
+2<!-- Booking section snippet for insertion testing -->
+<section id="booking" class="booking">
+    <div class="container">
+        <div class="section-header">
+            <span class="section-subtitle">Book an Event</span>
+3.                      <h2 class="section-title">Make a Booking</h2>
+            <div class="section-divider"></div>
+            <p class="section-description">Choose a package and tell us about your event. We'll get back with availability and a detailed quote.</p>
+        </div>
+        <div class="booking-grid">
+            <div class="booking-form-wrapper">
+                <form id="bookingForm" class="booking-form" data-formspree="">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="b_name">Full Name *</label>
+                            <input type="text" id="b_name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="b_email">Email Address *</label>
+                            <input type="email" id="b_email" name="email" required>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="b_phone">Phone Number</label>
+                            <input type="tel" id="b_phone" name="phone">
+                        </div>
+                        <div class="form-group">
+                            <label for="b_package">Select Package *</label>
+                            <select id="b_package" name="package" required>
+                                <option value="">Select a package</option>
+                                <option value="silver">Silver — UGX 1,200,000</option>
+                                <option value="gold">Gold — UGX 2,500,000</option>
+                                <option value="platinum">Platinum — UGX 5,000,000</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="b_guests">Number of Guests</label>
+                            <input type="number" id="b_guests" name="guests" min="1" placeholder="e.g. 150">
+                        </div>
+                        <div class="form-group">
+                            <label for="b_venue">Venue</label>
+                            <input type="text" id="b_venue" name="venue" placeholder="Venue name / address">
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="b_date">Event Date *</label>
+                            <input type="date" id="b_date" name="eventDate" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="b_time">Event Time</label>
+                            <input type="time" id="b_time" name="eventTime">
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="b_budget">Estimated Budget (UGX)</label>
+                        <input type="text" id="b_budget" name="budget" placeholder="UGX">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="b_message">Additional Details</label>
+                        <textarea id="b_message" name="message" rows="4" placeholder="Tell us any special requests or details"></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary btn-full">Request Booking</button>
+                </form>
+
+                <div id="bookingMessage" class="form-message"></div>
+            </div>
+
+            <aside class="booking-info">
+                <h3>Fast Booking</h3>
+                <p>We respond to booking requests within 24 hours. After submitting, you will receive a confirmation and a booking reference if your date is available.</p>
+                <ul class="booking-benefits">
+                    <li><i class="fas fa-check"></i> Personalized consultation</li>
+                    <li><i class="fas fa-check"></i> Flexible packages</li>
+                    <li><i class="fas fa-check"></i> On-site coordination</li>
+                </ul>
+            </aside>
+        </div>
+    </div>
+
+    <!-- Booking confirmation modal -->
+    <div id="bookingModal" class="modal" aria-hidden="true">
+        <div class="modal-content">
+            <button class="modal-close" aria-label="Close">&times;</button>
+            <h3>Booking Submitted</h3>
+            <p id="bookingSummary"></p>
+            <p class="muted">We'll contact you shortly with availability and next steps.</p>
+            <button class="btn btn-primary" id="modalDone">Done</button>
+        </div>
+    </div>
+</section>
